@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Security Community",
+  "description": "A modern, interactive introduction page for a college cyber security community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
